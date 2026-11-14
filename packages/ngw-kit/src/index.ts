@@ -12,6 +12,7 @@ export * from './NgwResource';
 export * from './NgwWebmapItem';
 export * from './NgwWebmapLayerAdapter';
 export * from './utils/createLayerSymbolParam';
+export * from './utils/createNgwDisplayFieldsMapper';
 export * from './utils/createPopupContent';
 export * from './utils/featureLayerUtils';
 export * from './utils/fetchNgwExtent';
