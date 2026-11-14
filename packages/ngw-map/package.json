@@ -1,6 +1,6 @@
 {
   "name": "@nextgis/ngw-map",
-  "version": "4.1.1",
+  "version": "4.1.4",
   "_priority": 11,
   "description": "",
   "main": "index.js",
@@ -11,7 +11,7 @@
   "dependencies": {
     "@nextgis/icons": "4.1.1",
     "@nextgis/ngw-connector": "4.1.1",
-    "@nextgis/ngw-kit": "4.1.1",
+    "@nextgis/ngw-kit": "4.1.4",
     "@nextgis/qms-kit": "4.1.1",
     "@nextgis/utils": "4.1.1",
     "@nextgis/webmap": "4.1.1",

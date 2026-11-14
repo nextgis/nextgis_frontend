@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [4.1.4](https://github.com/nextgis/nextgis_frontend/compare/v4.1.3...v4.1.4) (2026-11-14)
+
+
+### Features
+
+* **ngw:** prepare NGW display fields ([11a0238](https://github.com/nextgis/nextgis_frontend/commit/11a02382407c1be580c003409c333a5c5142185d))
+
+
+
+
+
 ## [4.1.1](https://github.com/nextgis/nextgis_frontend/compare/v4.1.0...v4.1.1) (2026-11-13)
 
 **Note:** Version bump only for package @nextgis/ngw-kit

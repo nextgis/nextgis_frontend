@@ -1672,7 +1672,7 @@ __metadata:
     "@nextgis/build-tools": 4.0.2
     "@nextgis/cancelable-promise": 4.0.2
     "@nextgis/ngw-connector": 4.1.1
-    "@nextgis/ngw-kit": 4.1.1
+    "@nextgis/ngw-kit": 4.1.4
     "@nextgis/utils": 4.1.1
     "@types/events": ^3.0.0
     "@types/geojson": ^7946.0.14
@@ -1782,7 +1782,7 @@ __metadata:
   dependencies:
     "@nextgis/build-tools": "file:../build-tools"
     "@nextgis/cesium-map-adapter": 4.1.1
-    "@nextgis/ngw-map": 4.1.1
+    "@nextgis/ngw-map": 4.1.4
     "@types/events": ^3.0.0
     cesium: 1.96.0
     events: "*"
@@ -1803,7 +1803,7 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@nextgis/ngw-kit@4.1.1, @nextgis/ngw-kit@workspace:*, @nextgis/ngw-kit@workspace:packages/ngw-kit":
+"@nextgis/ngw-kit@4.1.4, @nextgis/ngw-kit@workspace:*, @nextgis/ngw-kit@workspace:packages/ngw-kit":
   version: 0.0.0-use.local
   resolution: "@nextgis/ngw-kit@workspace:packages/ngw-kit"
   dependencies:
@@ -1827,19 +1827,19 @@ __metadata:
   dependencies:
     "@nextgis/build-tools": 4.0.2
     "@nextgis/leaflet-map-adapter": 4.1.3
-    "@nextgis/ngw-map": 4.1.1
+    "@nextgis/ngw-map": 4.1.4
     leaflet.wms: "*"
   languageName: unknown
   linkType: soft
 
-"@nextgis/ngw-map@4.1.1, @nextgis/ngw-map@workspace:packages/ngw-map":
+"@nextgis/ngw-map@4.1.4, @nextgis/ngw-map@workspace:packages/ngw-map":
   version: 0.0.0-use.local
   resolution: "@nextgis/ngw-map@workspace:packages/ngw-map"
   dependencies:
     "@nextgis/build-tools": 4.0.2
     "@nextgis/icons": 4.1.1
     "@nextgis/ngw-connector": 4.1.1
-    "@nextgis/ngw-kit": 4.1.1
+    "@nextgis/ngw-kit": 4.1.4
     "@nextgis/qms-kit": 4.1.1
     "@nextgis/utils": 4.1.1
     "@nextgis/webmap": 4.1.1
@@ -1855,7 +1855,7 @@ __metadata:
   dependencies:
     "@nextgis/build-tools": 4.0.2
     "@nextgis/maplibre-gl-map-adapter": 4.1.1
-    "@nextgis/ngw-map": 4.1.1
+    "@nextgis/ngw-map": 4.1.4
   languageName: unknown
   linkType: soft
 
@@ -1864,7 +1864,7 @@ __metadata:
   resolution: "@nextgis/ngw-ol@workspace:packages/ngw-ol"
   dependencies:
     "@nextgis/build-tools": 4.0.2
-    "@nextgis/ngw-map": 4.1.1
+    "@nextgis/ngw-map": 4.1.4
     "@nextgis/ol-map-adapter": 4.1.1
     "@types/events": ^3.0.0
     events: "*"
@@ -1877,7 +1877,7 @@ __metadata:
   dependencies:
     "@nextgis/build-tools": 4.0.2
     "@nextgis/ngw-connector": 4.1.1
-    "@nextgis/ngw-kit": 4.1.1
+    "@nextgis/ngw-kit": 4.1.4
     "@nextgis/utils": 4.1.1
     "@nextgis/webmap": 4.1.1
     reflect-metadata: ^0.1.13
@@ -2064,19 +2064,21 @@ __metadata:
   dependencies:
     "@nextgis/build-tools": 4.0.2
     "@nextgis/leaflet-map-adapter": 4.1.3
-    "@nextgis/react-ngw-map": 4.1.2
+    "@nextgis/react-ngw-map": 4.1.4
   peerDependencies:
     react: "*"
     react-dom: "*"
   languageName: unknown
   linkType: soft
 
-"@nextgis/react-ngw-map@4.1.2, @nextgis/react-ngw-map@workspace:packages/react-ngw-map":
+"@nextgis/react-ngw-map@4.1.4, @nextgis/react-ngw-map@workspace:packages/react-ngw-map":
   version: 0.0.0-use.local
   resolution: "@nextgis/react-ngw-map@workspace:packages/react-ngw-map"
   dependencies:
     "@nextgis/build-tools": 4.0.2
-    "@nextgis/ngw-map": 4.1.1
+    "@nextgis/ngw-connector": 4.1.1
+    "@nextgis/ngw-kit": 4.1.4
+    "@nextgis/ngw-map": 4.1.4
     "@nextgis/utils": 4.1.1
     "@types/react": ^19.2.18
     "@types/react-dom": ^19.2.5
@@ -2092,7 +2094,7 @@ __metadata:
   dependencies:
     "@nextgis/build-tools": 4.0.2
     "@nextgis/maplibre-gl-map-adapter": 4.1.1
-    "@nextgis/react-ngw-map": 4.1.2
+    "@nextgis/react-ngw-map": 4.1.4
   peerDependencies:
     react: "*"
     react-dom: "*"
@@ -2105,7 +2107,7 @@ __metadata:
   dependencies:
     "@nextgis/build-tools": 4.0.2
     "@nextgis/ol-map-adapter": 4.1.1
-    "@nextgis/react-ngw-map": 4.1.2
+    "@nextgis/react-ngw-map": 4.1.4
   peerDependencies:
     react: "*"
     react-dom: "*"

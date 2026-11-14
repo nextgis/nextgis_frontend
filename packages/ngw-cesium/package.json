@@ -1,6 +1,6 @@
 {
   "name": "@nextgis/ngw-cesium",
-  "version": "4.1.1",
+  "version": "4.1.4",
   "private": true,
   "description": "",
   "main": "lib/ngw-cesium.js",
@@ -9,7 +9,7 @@
   "types": "lib/index.d.ts",
   "dependencies": {
     "@nextgis/cesium-map-adapter": "4.1.1",
-    "@nextgis/ngw-map": "4.1.1",
+    "@nextgis/ngw-map": "4.1.4",
     "@types/events": "^3.0.0",
     "cesium": "1.96.0",
     "events": "*"
