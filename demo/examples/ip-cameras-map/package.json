@@ -23,6 +23,6 @@
     "@nextgis/ngw-maplibre-gl": "*",
     "@nextgis/ngw-ol": "*",
     "@types/geojson": "^7946.0.16",
-    "vite": "^6.3.5"
+    "vite": "^6.4.6"
   }
 }
