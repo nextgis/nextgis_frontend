@@ -212,7 +212,7 @@ __metadata:
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
     "@nextgis/webmap": "*"
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -224,7 +224,7 @@ __metadata:
     "@nextgis/ngw-leaflet": "*"
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -236,7 +236,7 @@ __metadata:
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
     "@types/geojson": ^7946.0.16
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -247,7 +247,7 @@ __metadata:
     "@nextgis/ngw-leaflet": "*"
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -258,7 +258,7 @@ __metadata:
     "@nextgis/ngw-leaflet": "*"
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -269,7 +269,7 @@ __metadata:
     "@nextgis/ngw-leaflet": "*"
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -280,7 +280,7 @@ __metadata:
     "@nextgis/ngw-leaflet": "*"
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -292,7 +292,7 @@ __metadata:
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
     "@types/geojson": ^7946.0.16
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -304,7 +304,7 @@ __metadata:
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
     "@types/geojson": ^7946.0.16
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -316,7 +316,7 @@ __metadata:
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
     "@types/geojson": ^7946.0.16
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -328,7 +328,7 @@ __metadata:
     "@nextgis/ngw-leaflet": "*"
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -341,7 +341,7 @@ __metadata:
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
     "@types/geojson": ^7946.0.16
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -354,7 +354,7 @@ __metadata:
     "@nextgis/ngw-ol": "*"
     "@nextgis/utils": "*"
     "@types/geojson": ^7946.0.16
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -366,7 +366,7 @@ __metadata:
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
     "@nextgis/webmap": "*"
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -379,7 +379,7 @@ __metadata:
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
     "@nextgis/utils": "*"
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -390,7 +390,7 @@ __metadata:
     "@nextgis/ngw-leaflet": "*"
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -401,7 +401,7 @@ __metadata:
     "@nextgis/ngw-leaflet": "*"
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -412,7 +412,7 @@ __metadata:
     "@nextgis/ngw-leaflet": "*"
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -425,7 +425,7 @@ __metadata:
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
     "@types/node": ^24.13.3
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -436,7 +436,7 @@ __metadata:
     "@nextgis/ngw-leaflet": "*"
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -448,7 +448,7 @@ __metadata:
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
     "@nextgis/properties-filter": "*"
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -460,7 +460,7 @@ __metadata:
     "@nextgis/ngw-leaflet": "*"
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -472,7 +472,7 @@ __metadata:
     "@nextgis/ngw-leaflet": "*"
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -483,7 +483,7 @@ __metadata:
     "@nextgis/ngw-leaflet": "*"
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -496,7 +496,7 @@ __metadata:
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
     "@nextgis/properties-filter": "*"
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -508,7 +508,7 @@ __metadata:
     "@nextgis/ngw-leaflet": "*"
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -520,7 +520,7 @@ __metadata:
     "@nextgis/ngw-leaflet": "*"
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -532,7 +532,7 @@ __metadata:
     "@nextgis/ngw-leaflet": "*"
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -543,7 +543,7 @@ __metadata:
     "@nextgis/ngw-leaflet": "*"
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -555,7 +555,7 @@ __metadata:
     "@nextgis/ngw-leaflet": "*"
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -566,7 +566,7 @@ __metadata:
     "@nextgis/ngw-leaflet": "*"
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -577,7 +577,7 @@ __metadata:
     "@nextgis/ngw-leaflet": "*"
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -588,7 +588,7 @@ __metadata:
     "@nextgis/ngw-leaflet": "*"
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -599,7 +599,7 @@ __metadata:
     "@nextgis/ngw-leaflet": "*"
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -611,7 +611,7 @@ __metadata:
     "@nextgis/ngw-leaflet": "*"
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -623,7 +623,7 @@ __metadata:
     "@nextgis/ngw-leaflet": "*"
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -635,7 +635,7 @@ __metadata:
     "@nextgis/ngw-leaflet": "*"
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -646,7 +646,7 @@ __metadata:
     "@nextgis/ngw-leaflet": "*"
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -657,7 +657,7 @@ __metadata:
     "@nextgis/ngw-leaflet": "*"
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -668,7 +668,7 @@ __metadata:
     "@nextgis/ngw-leaflet": "*"
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -682,7 +682,7 @@ __metadata:
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
     "@types/geojson": ^7946.0.16
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -693,7 +693,7 @@ __metadata:
     "@nextgis/ngw-leaflet": "*"
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -706,7 +706,7 @@ __metadata:
     "@nextgis/react-ngw-ol": "*"
     react: ^19.2.8
     react-dom: ^19.2.8
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -715,12 +715,14 @@ __metadata:
   resolution: "@nextgis-example/demo-react-identification@workspace:react-identification"
   dependencies:
     "@nextgis/ngw-kit": "*"
+    "@nextgis/paint": "*"
     "@nextgis/react-ngw-leaflet": "*"
+    "@nextgis/react-ngw-map": "*"
     "@nextgis/react-ngw-maplibre-gl": "*"
     "@nextgis/react-ngw-ol": "*"
     react: ^19.2.8
     react-dom: ^19.2.8
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -731,7 +733,7 @@ __metadata:
     "@nextgis/ngw-leaflet": "*"
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -742,7 +744,7 @@ __metadata:
     "@nextgis/ngw-leaflet": "*"
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -754,7 +756,7 @@ __metadata:
     "@nextgis/ngw-leaflet": "*"
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -767,7 +769,7 @@ __metadata:
     "@nextgis/ngw-ol": "*"
     "@nextgis/webmap": "*"
     "@types/geojson": ^7946.0.16
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -778,7 +780,7 @@ __metadata:
     "@nextgis/ngw-leaflet": "*"
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -792,7 +794,7 @@ __metadata:
     "@nextgis/ngw-ol": "*"
     "@nextgis/webmap": "*"
     "@types/geojson": ^7946.0.16
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -804,7 +806,7 @@ __metadata:
     "@nextgis/ngw-leaflet": "*"
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -815,7 +817,7 @@ __metadata:
     "@nextgis/ngw-leaflet": "*"
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -826,7 +828,7 @@ __metadata:
     "@nextgis/ngw-leaflet": "*"
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -840,7 +842,7 @@ __metadata:
     "@nextgis/ngw-ol": "*"
     "@nextgis/webmap": "*"
     "@types/geojson": ^7946.0.16
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -852,7 +854,7 @@ __metadata:
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
     "@types/node": ^24.13.3
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -866,7 +868,7 @@ __metadata:
     "@nextgis/paint": "*"
     "@nextgis/webmap": "*"
     "@types/geojson": ^7946.0.16
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -880,7 +882,7 @@ __metadata:
     "@nextgis/utils": "*"
     "@nextgis/webmap": "*"
     "@types/geojson": ^7946.0.16
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -892,7 +894,7 @@ __metadata:
     "@nextgis/ngw-leaflet": "*"
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -904,7 +906,7 @@ __metadata:
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
     "@nextgis/utils": "*"
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -916,7 +918,7 @@ __metadata:
     "@nextgis/ngw-leaflet": "*"
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -928,7 +930,7 @@ __metadata:
     "@nextgis/ngw-leaflet": "*"
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -939,7 +941,7 @@ __metadata:
     "@nextgis/ngw-leaflet": "*"
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -951,7 +953,7 @@ __metadata:
     "@nextgis/ngw-leaflet": "*"
     "@nextgis/ngw-maplibre-gl": "*"
     "@nextgis/ngw-ol": "*"
-    vite: ^6.3.5
+    vite: ^6.4.6
   languageName: unknown
   linkType: soft
 
@@ -964,10 +966,26 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@nextgis/cache@npm:4.1.1":
+  version: 4.1.1
+  resolution: "@nextgis/cache@npm:4.1.1"
+  dependencies:
+    "@nextgis/utils": 4.1.1
+  checksum: 75fade652e51ad9d72444ba40d127dc533c4a754e8ea96530ad123677becd9af570f85dea7da131d22550126e03e447906f8dbb68727be2c24230ab855d13b1e
+  languageName: node
+  linkType: hard
+
 "@nextgis/cancelable-promise@npm:3.0.0":
   version: 3.0.0
   resolution: "@nextgis/cancelable-promise@npm:3.0.0"
   checksum: 7c79e9b90196fc664d1aae8945a2576a650b559a067385ad6c3cb4b0ddae500c90dc89e6d7dfab8c87a006c121b6a899e5c35c0bc6a93111b9fef9061a4b7ce0
+  languageName: node
+  linkType: hard
+
+"@nextgis/cancelable-promise@npm:4.0.2":
+  version: 4.0.2
+  resolution: "@nextgis/cancelable-promise@npm:4.0.2"
+  checksum: ba97aa11db91805d342c665986d52141fc5f3707e348ce1b5fcca53f04dfae4ba2442d581314d6687bfcffeb0f047da45e44001f2ce705139c6cd2682c1b9d6c
   languageName: node
   linkType: hard
 
@@ -984,10 +1002,29 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@nextgis/control-container@npm:4.1.1":
+  version: 4.1.1
+  resolution: "@nextgis/control-container@npm:4.1.1"
+  dependencies:
+    "@nextgis/dom": 4.0.2
+    "@nextgis/utils": 4.1.1
+    "@types/events": ^3.0.0
+    events: "*"
+  checksum: aad420ef66a25267017fe95d268e11693294849d0e9f1ae7540b2b579d243d398e5967a2afd96bd3fe614db50a938798cc2611a0f76d6716b06e9f7c16a383c5
+  languageName: node
+  linkType: hard
+
 "@nextgis/dom@npm:3.0.0":
   version: 3.0.0
   resolution: "@nextgis/dom@npm:3.0.0"
   checksum: c6ecfb15a3e91859bfe8a3bc453e0816c1e60d924932fe8c90566d4ae57e8da8158ff8cf91eb947dc61c269f3087a0a31666480a7ad8a38443a378a9e01bd792
+  languageName: node
+  linkType: hard
+
+"@nextgis/dom@npm:4.0.2":
+  version: 4.0.2
+  resolution: "@nextgis/dom@npm:4.0.2"
+  checksum: 43cdcbe96787a91fb49bbbee79108d61dc69888a621ec9dede9d4efffa54f4190235ee62c3482ee6dff02cb95b78321278b23da04652898e2ad89b06a8c875db
   languageName: node
   linkType: hard
 
@@ -1020,6 +1057,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@nextgis/icons@npm:4.1.1":
+  version: 4.1.1
+  resolution: "@nextgis/icons@npm:4.1.1"
+  dependencies:
+    "@nextgis/paint": 4.1.1
+  checksum: 011c805554159db26cfb1c652607e9fcfe9e5d9862fc71fbf34f4c94acdc4aecd3f3660b6dac722cc2d210867b9007696297e8d87ede20aa440a14c2af8cc730
+  languageName: node
+  linkType: hard
+
 "@nextgis/item@npm:3.0.0":
   version: 3.0.0
   resolution: "@nextgis/item@npm:3.0.0"
@@ -1028,6 +1074,18 @@ __metadata:
     "@types/events": ^3.0.0
     events: "*"
   checksum: 2535f49ce5e0fe4066f0268ee0bd90c2a37e5efed5afa2ed0cf902afc478d472d036bcc0ccf18212529fa7d8087be31aabd8bebe0b70d041819b7adc5ee438ae
+  languageName: node
+  linkType: hard
+
+"@nextgis/item@npm:4.1.1":
+  version: 4.1.1
+  resolution: "@nextgis/item@npm:4.1.1"
+  dependencies:
+    "@nextgis/tree": 4.1.1
+    "@types/events": ^3.0.0
+    events: "*"
+    strict-event-emitter-types: ^2.0.0
+  checksum: c5b2cd4158d13ed7307ebfe925bc905754e4ba27e7196456cd3bd1c3a26489830ddd0868d2fd64e181dedde1562fdd702b44cb0790451963a38788ac2ad2b0f6
   languageName: node
   linkType: hard
 
@@ -1081,6 +1139,20 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@nextgis/ngw-connector@npm:4.1.1":
+  version: 4.1.1
+  resolution: "@nextgis/ngw-connector@npm:4.1.1"
+  dependencies:
+    "@nextgis/cache": 4.1.1
+    "@nextgis/cancelable-promise": 4.0.2
+    "@nextgis/utils": 4.1.1
+    "@types/events": ^3.0.0
+    events: "*"
+    form-data: ^4.0.6
+  checksum: ba02a8256346bd8f7f4f723ad1ab3467d8e69bc42318835e285d0c4c74c2d138077702ea88294760867a0c3c106a1ea4ff2c8e7f6b015450c8dbcd1469fad2ab
+  languageName: node
+  linkType: hard
+
 "@nextgis/ngw-kit@npm:*, @nextgis/ngw-kit@npm:3.1.0":
   version: 3.1.0
   resolution: "@nextgis/ngw-kit@npm:3.1.0"
@@ -1096,6 +1168,24 @@ __metadata:
     events: "*"
     strict-event-emitter-types: ^2.0.0
   checksum: 4bffd9d0e2a6eb03e2beddb2a36f9f5fc83fc97d7487cc9a71fba7a1e4451b864f1bd706544ef69d0e0046d5e2600bd34da5bc24e76f91af2f539ce04dbccf97
+  languageName: node
+  linkType: hard
+
+"@nextgis/ngw-kit@npm:4.1.4":
+  version: 4.1.4
+  resolution: "@nextgis/ngw-kit@npm:4.1.4"
+  dependencies:
+    "@nextgis/cancelable-promise": 4.0.2
+    "@nextgis/item": 4.1.1
+    "@nextgis/ngw-connector": 4.1.1
+    "@nextgis/properties-filter": 4.1.1
+    "@nextgis/qms-kit": 4.1.1
+    "@nextgis/utils": 4.1.1
+    "@nextgis/webmap": 4.1.1
+    "@types/events": ^3.0.0
+    events: "*"
+    strict-event-emitter-types: ^2.0.0
+  checksum: 17beeeb1f94d9af97ecf2eab5fc13be02ce689f263903e8a814675bbef6e77f059753903f40c926034b5b33fb14a9a4f49b36315c7ea45de5da6492ac10bff6d
   languageName: node
   linkType: hard
 
@@ -1124,6 +1214,23 @@ __metadata:
     events: "*"
     strict-event-emitter-types: ^2.0.0
   checksum: 83784fa814dac13615c65435e6268935a695d5692f424a4c401818d2d526627b7344c5dd88008ebfc6b5f34f1e57c7c7dd01b377e901f908c4bbdaeb3c27bdb7
+  languageName: node
+  linkType: hard
+
+"@nextgis/ngw-map@npm:4.1.4":
+  version: 4.1.4
+  resolution: "@nextgis/ngw-map@npm:4.1.4"
+  dependencies:
+    "@nextgis/icons": 4.1.1
+    "@nextgis/ngw-connector": 4.1.1
+    "@nextgis/ngw-kit": 4.1.4
+    "@nextgis/qms-kit": 4.1.1
+    "@nextgis/utils": 4.1.1
+    "@nextgis/webmap": 4.1.1
+    "@types/events": ^3.0.0
+    events: "*"
+    strict-event-emitter-types: ^2.0.0
+  checksum: f3f9de0bef1142c88a272fcdab958e5e0bf2b0cbdc5423599f6c75ef49d4010ad4f5fea158338f2128a8471bfefd8e3b6de712b262e476d50fde8339dd954592
   languageName: node
   linkType: hard
 
@@ -1192,6 +1299,17 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@nextgis/paint@npm:4.1.1":
+  version: 4.1.1
+  resolution: "@nextgis/paint@npm:4.1.1"
+  dependencies:
+    "@nextgis/expression": 4.0.2
+    "@nextgis/properties-filter": 4.1.1
+    "@types/geojson": ^7946.0.14
+  checksum: 5672ffcc19307a8320bd463bc7b9b179517dfc81e247013d3bf40df9d89591398c150e148cc129f0182e424e1762a69ade9803a9e38195028c36f7ca99947a39
+  languageName: node
+  linkType: hard
+
 "@nextgis/properties-filter@npm:*, @nextgis/properties-filter@npm:3.0.0":
   version: 3.0.0
   resolution: "@nextgis/properties-filter@npm:3.0.0"
@@ -1212,6 +1330,23 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@nextgis/properties-filter@npm:4.1.1":
+  version: 4.1.1
+  resolution: "@nextgis/properties-filter@npm:4.1.1"
+  dependencies:
+    "@nextgis/utils": 4.1.1
+    "@types/geojson": ^7946.0.14
+  checksum: 136b9a705e5c145b12d86eaafe36f51d60e75aa244990535a256859bf9da4140c3208ce714b53d31ed145506a40317c4a33a6b687c212a9023c173151bdb0abf
+  languageName: node
+  linkType: hard
+
+"@nextgis/qms-core@npm:4.0.2":
+  version: 4.0.2
+  resolution: "@nextgis/qms-core@npm:4.0.2"
+  checksum: 3ff403821eaa3e5fd327ff4c5ab853645b4698c81190dcf671e422a060e9e9e85130d6af20c13496fc9463d2ec175ae274ad6c223610ef6c930563a7e5380a46
+  languageName: node
+  linkType: hard
+
 "@nextgis/qms-kit@npm:3.1.0":
   version: 3.1.0
   resolution: "@nextgis/qms-kit@npm:3.1.0"
@@ -1219,6 +1354,17 @@ __metadata:
     "@nextgis/utils": 3.0.0
     "@nextgis/webmap": 3.1.0
   checksum: d9c6c34ede5c850647989f6b21c38658882f1999c92d29e1e421fac98882a4f80d90853ae22be07eaf1a07e168a0b6532371bd31278ebede4e7c13a157d11caa
+  languageName: node
+  linkType: hard
+
+"@nextgis/qms-kit@npm:4.1.1":
+  version: 4.1.1
+  resolution: "@nextgis/qms-kit@npm:4.1.1"
+  dependencies:
+    "@nextgis/qms-core": 4.0.2
+    "@nextgis/utils": 4.1.1
+    "@nextgis/webmap": 4.1.1
+  checksum: 104a1dac7ce59d035f37ac75f6eb4552c9fe823b697d044f865c3465196eec08f648b44873c326a12d134ffff2b536ffc8c4a313c9272bedc765494918389c99
   languageName: node
   linkType: hard
 
@@ -1236,6 +1382,21 @@ __metadata:
     "@nextgis/leaflet-map-adapter": 3.1.0
     "@nextgis/react-ngw-map": 3.1.0
   checksum: 383c40caed7487ae0cc6a8b6f0fbed6596057628bc6e3f2b94b415be7df64fd951d453cea28b11eff3d7902d2c11f2b5fe027da1cb65217f976f31373999d9d9
+  languageName: node
+  linkType: hard
+
+"@nextgis/react-ngw-map@npm:*":
+  version: 4.1.4
+  resolution: "@nextgis/react-ngw-map@npm:4.1.4"
+  dependencies:
+    "@nextgis/ngw-connector": 4.1.1
+    "@nextgis/ngw-kit": 4.1.4
+    "@nextgis/ngw-map": 4.1.4
+    "@nextgis/utils": 4.1.1
+  peerDependencies:
+    react: "*"
+    react-dom: "*"
+  checksum: 990058743ef4dfa2bd6763048bf3c9efb80da59b1bda71707475e69b8e8bedc6fbb4c3fda82a6d87f1559048182d79274be02d360c5d87ef022e44e7588b0caf
   languageName: node
   linkType: hard
 
@@ -1282,6 +1443,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@nextgis/tree@npm:4.1.1":
+  version: 4.1.1
+  resolution: "@nextgis/tree@npm:4.1.1"
+  dependencies:
+    "@nextgis/properties-filter": 4.1.1
+    "@nextgis/utils": 4.1.1
+  checksum: 04caea10abd3f653a44222b4c3bb7c0d1a423de3e6a91b3184b747f70e40e67845680f0e9df76c4d829c159a176bf4ee01e6959e634fae39643e2f2914b022f1
+  languageName: node
+  linkType: hard
+
 "@nextgis/utils@npm:*, @nextgis/utils@npm:3.0.0":
   version: 3.0.0
   resolution: "@nextgis/utils@npm:3.0.0"
@@ -1293,6 +1464,13 @@ __metadata:
   version: 4.0.2
   resolution: "@nextgis/utils@npm:4.0.2"
   checksum: ed6b99591b249ed9ea49af89524c94ca2b883b5f335bc945f5fcd2f61039241ab69cb1feea09a78a1442b6f94ccf15ad12685968e82ee189f86ca2c5a055db19
+  languageName: node
+  linkType: hard
+
+"@nextgis/utils@npm:4.1.1":
+  version: 4.1.1
+  resolution: "@nextgis/utils@npm:4.1.1"
+  checksum: 84f4f8828d43e53160ccd58b59e19e8494a063dfe6b9695ee260f4a710bde6e7632f8c0a3cc2209777ea0c40c2f5bba6cad5e130c8b7ca4e8c7bb61a26d6db71
   languageName: node
   linkType: hard
 
@@ -1309,6 +1487,23 @@ __metadata:
     events: "*"
     strict-event-emitter-types: ^2.0.0
   checksum: 87ce230168cda401646c6b8e6f073dc1dfc1b98915683a4f65cf12e6394c97c10697538999f4cb0733403215f4e9998a26fd8e72ab309a331550e3c47e40e6c0
+  languageName: node
+  linkType: hard
+
+"@nextgis/webmap@npm:4.1.1":
+  version: 4.1.1
+  resolution: "@nextgis/webmap@npm:4.1.1"
+  dependencies:
+    "@nextgis/cancelable-promise": 4.0.2
+    "@nextgis/control-container": 4.1.1
+    "@nextgis/paint": 4.1.1
+    "@nextgis/properties-filter": 4.1.1
+    "@nextgis/utils": 4.1.1
+    "@types/events": ^3.0.0
+    "@types/geojson": ^7946.0.14
+    events: "*"
+    strict-event-emitter-types: ^2.0.0
+  checksum: deaa7ae478d03ebf284129095492c95ad8dfab1dffe06bfb66848281385d99571867905e50977e2de85464c9d8c548793cc37635c42314a77dfe64241acc8e11
   languageName: node
   linkType: hard
 
@@ -1812,6 +2007,19 @@ __metadata:
   languageName: node
   linkType: hard
 
+"form-data@npm:^4.0.6":
+  version: 4.0.7
+  resolution: "form-data@npm:4.0.7"
+  dependencies:
+    asynckit: ^0.4.0
+    combined-stream: ^1.0.8
+    es-set-tostringtag: ^2.1.0
+    hasown: ^2.0.4
+    mime-types: ^2.1.35
+  checksum: 69e99b091f574a5688d743f05f11bd93940be4ed5bade5acb8ff5fd412bc2400008c985cf2aa453b83603abaee56d74d8fd702d9b767cc1e2b92ed1289c627f8
+  languageName: node
+  linkType: hard
+
 "fsevents@npm:~2.3.2, fsevents@npm:~2.3.3":
   version: 2.3.3
   resolution: "fsevents@npm:2.3.3"
@@ -2312,9 +2520,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vite@npm:^6.3.5":
-  version: 6.4.3
-  resolution: "vite@npm:6.4.3"
+"vite@npm:^6.4.6":
+  version: 6.4.6
+  resolution: "vite@npm:6.4.6"
   dependencies:
     esbuild: ^0.25.0
     fdir: ^6.4.4
@@ -2363,7 +2571,7 @@ __metadata:
       optional: true
   bin:
     vite: bin/vite.js
-  checksum: 349e2cc44efa3fad3f89f415f45c5a94ee08d710b87b3e8b3f2556494c34b0f56af9f92c42316ff2117e442bbda617aa2ee502772f2301fcb687020b6be96f7e
+  checksum: 4aa90fa98a78e5a08369ac2af81364ce88cb34351d9f6b9509df9392e4baa7ea8a97d08dd7b0c22e71c1607df10bdf3dd6fca860e15ad476a5e904fc12b883a9
   languageName: node
   linkType: hard
 

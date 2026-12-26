@@ -21,6 +21,6 @@
   "devDependencies": {
     "@nextgis/ngw-maplibre-gl": "*",
     "@nextgis/ngw-ol": "*",
-    "vite": "^6.3.5"
+    "vite": "^6.4.6"
   }
 }
